@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "milight-smart-light",
-    "version": "1.2.3",
+    "version": "1.2.4",
     "news": {
+      "1.2.4": {
+        "en": "Fix lost commands with slow iBox bridges: responses are matched to requests and invalid sessions are never accepted (node-milight-promise 0.3.3)",
+        "de": "Verlorene Befehle bei langsamen iBox-Bridges behoben: Antworten werden den Anfragen zugeordnet, ungültige Sessions nie übernommen (node-milight-promise 0.3.3)"
+      },
       "1.2.3": {
         "en": "Compatibility with js-controller 7/8: replaced deprecated object/enum methods, fixed crash when creating zones (enumName null)",
         "de": "Kompatibilität mit js-controller 7/8: veraltete Objekt-/Enum-Methoden ersetzt, Absturz beim Anlegen von Zonen (enumName null) behoben"
