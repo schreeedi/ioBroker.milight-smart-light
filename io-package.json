@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "milight-smart-light",
-    "version": "1.2.4",
+    "version": "1.3.0",
     "news": {
+      "1.3.0": {
+        "en": "New zone option \"all\" (zone 0) to switch all zones with one command (#41); only runtime packages are installed now (much faster, lighter install); @iobroker/adapter-core 3; requires js-controller >= 6 and Node.js >= 18",
+        "de": "Neue Zonen-Option \"alle\" (Zone 0), schaltet alle Zonen mit einem Befehl (#41); es werden nur noch Laufzeit-Pakete installiert (deutlich schnellere, schlankere Installation); @iobroker/adapter-core 3; benötigt js-controller >= 6 und Node.js >= 18"
+      },
       "1.2.4": {
         "en": "Fix lost commands with slow iBox bridges: responses are matched to requests and invalid sessions are never accepted (node-milight-promise 0.3.3)",
         "de": "Verlorene Befehle bei langsamen iBox-Bridges behoben: Antworten werden den Anfragen zugeordnet, ungültige Sessions nie übernommen (node-milight-promise 0.3.3)"
@@ -96,7 +100,6 @@
         "zh-cn": "RGB（W）中的错误修复"
       }
     },
-    "title": "milight-smart-light",
     "titleLang": {
       "en": "milight-smart-light for Milight-Bridges",
       "de": "milight-smart-light für Milight-Bridges",
@@ -125,14 +128,15 @@
       "Steiger04 <steiger04@posteo.de>"
     ],
     "keywords": [
-      "ioBroker",
-      "template",
-      "Smart Home",
-      "home automation"
+      "milight",
+      "mi-light",
+      "limitlessled",
+      "easybulb",
+      "ibox",
+      "light"
     ],
     "license": "MIT",
     "platform": "Javascript/Node.js",
-    "main": "main.js",
     "icon": "milight-smart-light.png",
     "enabled": true,
     "extIcon": "https://raw.githubusercontent.com/Steiger04/ioBroker.milight-smart-light/master/admin/milight-smart-light.png",
@@ -148,13 +152,18 @@
     "supportStopInstance": true,
     "dependencies": [
       {
-        "js-controller": ">=3.3.0"
+        "js-controller": ">=6.0.11"
       }
     ],
     "localLinks": {
       "_default": {
         "link": "%protocol%://%ip%:%serverPort%"
       }
+    },
+    "tier": 3,
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
     }
   },
   "native": {
